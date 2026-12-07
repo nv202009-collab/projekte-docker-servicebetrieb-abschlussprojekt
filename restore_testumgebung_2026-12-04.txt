@@ -1,0 +1,15 @@
+=== Restore in getrennte Testumgebung am 04.12.2026 ===
+Quelle: backups/backup_20261126_164418
+Die gespeicherten SHA256-Prüfsummen wurden vor dem Test geprüft.
+
+Datenbank: ihk-restore-test-db, Netzwerk none, keine Host-Ports.
+Eigenes Volume: ihk-restore-test-db-data.
+Vor dem SQL-Import: 0 Tabellen. Nach dem Import: 12 Tabellen.
+
+WordPress-Dateien: portal_data.tar.gz in das separate Volume
+ihk-restore-test-wp-data entpackt. Ergebnis: 3436 Dateien.
+wp-content und wp-includes/version.php sind vorhanden.
+
+Ergebnis: Datenbank- und Datei-Restore in getrennte Test-Volumes gelungen.
+Der laufende Projektstack blieb unverändert. Kein Browser- oder
+HTTPS-Funktionstest der wiederhergestellten Kopie durchgeführt.

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title description">
+  <title id="title">Datenfluss im Rheinblick IT-Portal</title>
+  <desc id="description">Browser zu Nginx über Loopback. Nginx zu WordPress im Frontend-Netz. WordPress zu MariaDB im Backend-Netz. Die Datenbank hat keinen Host-Port.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#80602c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="998" height="238" rx="18" fill="#f7f4ec" stroke="#ded5bf" stroke-width="2"/>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="32" y="42" font-size="21" font-weight="700" fill="#22372c">Datenfluss auf dem lokalen Prüfungsgerät</text>
+    <g fill="#fffdf7" stroke="#c7cdbc" stroke-width="2">
+      <rect x="29" y="106" width="171" height="77" rx="11"/>
+      <rect x="285" y="106" width="171" height="77" rx="11"/>
+      <rect x="541" y="106" width="171" height="77" rx="11"/>
+      <rect x="797" y="106" width="174" height="77" rx="11"/>
+    </g>
+    <g fill="#22372c" font-size="22" font-weight="700" text-anchor="middle">
+      <text x="114.5" y="139">Browser</text><text x="370.5" y="139">Nginx</text>
+      <text x="626.5" y="139">WordPress</text><text x="884" y="139">MariaDB</text>
+    </g>
+    <g fill="#49554c" font-size="15" text-anchor="middle">
+      <text x="114.5" y="164">Windows-Host</text><text x="370.5" y="164">Reverse Proxy</text>
+      <text x="626.5" y="164">Portal</text><text x="884" y="164">Kein Host-Port</text>
+    </g>
+    <g stroke="#80602c" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M205 144H275"/><path d="M461 144H531"/><path d="M717 144H787"/>
+    </g>
+    <g fill="#63491d" font-size="14" font-weight="700" text-anchor="middle">
+      <text x="242" y="85">127.0.0.1</text>
+      <text x="499" y="85">Frontend-Netz</text>
+      <text x="755" y="85">Backend-Netz</text>
+    </g>
+    <text x="32" y="216" font-size="15" fill="#49554c">Nur Nginx veröffentlicht die lokalen Host-Ports 80 und 443.</text>
+  </g>
+</svg>

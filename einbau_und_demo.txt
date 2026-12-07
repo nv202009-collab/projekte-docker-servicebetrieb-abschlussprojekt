@@ -1,0 +1,11 @@
+Rheinblick-Portal für die lokale Live-Demo, Stand 07.12.2026
+Die Dateien ergänzen den bereits eingerichteten WordPress-Stack. Sie sind kein vollständiges WordPress-Backup.
+Vor einem Austausch vorhandene Dateien sichern.
+rheinblick-branding.php gehört im WordPress-Container nach /var/www/html/wp-content/mu-plugins/.
+rheinblick-logo-transparent.png gehört nach /var/www/html/wp-content/uploads/.
+Das Plugin wird dort automatisch geladen. Anschließend https://portal.rheinblick.test/ öffnen.
+Prüfen: Begrüßung und Logo auf der Startseite, Ticketformular nur im Ticketbereich.
+Ersatznachweis: screenshots/live-demo/07_portal_startseite.png.
+Die Ticketansicht ist eine Browser-Demo. Neue Tickets und Statusänderungen
+werden nicht dauerhaft in der WordPress-Datenbank gespeichert.
+Keine Zugangsdaten, Datenbankdateien oder Rohprotokolle mitliefern.

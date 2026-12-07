@@ -1,0 +1,26 @@
+Rheinblick Test-CA: Zertifikat prüfen und erneuern
+Nur für die lokale Testumgebung. Befehle im Projektordner ausführen.
+
+Gültigkeit, SAN und Fingerabdruck des Serverzertifikats prüfen:
+openssl x509 -in zertifikate/server/portal.rheinblick.test.crt -noout -dates -ext subjectAltName -fingerprint -sha256
+
+Restlaufzeit von mindestens 30 Tagen prüfen (Exit-Code 0 bedeutet mindestens 30 Tage):
+openssl x509 -in zertifikate/server/portal.rheinblick.test.crt -noout -checkend 2592000
+
+Kette und Hostname prüfen:
+openssl verify -CAfile zertifikate/ca/rheinblick-ca.crt -verify_hostname portal.rheinblick.test zertifikate/server/portal.rheinblick.test.crt
+
+Bei Erneuerung: Aktuelles Zertifikat und passenden Schlüssel geschützt lokal sichern.
+Mit der vorhandenen internen CA ein neues Serverzertifikat mit SAN DNS:portal.rheinblick.test
+ausstellen. Den privaten Schlüssel geschützt halten; niemals ins Abgabearchiv oder Git legen.
+Das neue Zertifikat vor dem Austausch samt Kette, Hostname und Gültigkeit prüfen.
+Im Wartungsfenster Zertifikat und passenden Schlüssel gemeinsam am konfigurierten Pfad
+ersetzen und den Reverse Proxy neu laden. Bei einem Fehler das geschützte alte Paar
+wiederherstellen und erneut prüfen. Eine abgelaufene CA erfordert einen getrennt
+geplanten Wechsel des Client-Vertrauens.
+
+Nach der Änderung vom Client prüfen:
+curl --cacert zertifikate/ca/rheinblick-ca.crt -I https://portal.rheinblick.test/
+curl -I http://portal.rheinblick.test/
+Erwartet: erfolgreicher HTTPS-Aufruf und HTTP-Weiterleitung auf HTTPS. Nicht mit -k prüfen.
+Gültigkeit und Ergebnis im Zertifikatsplan und im TLS-Prüfnachweis dokumentieren.

@@ -1,0 +1,19 @@
+=== Live-Demo: Compose-Prüfung und Dienststatus ===
+04.12.2026 11:53 CET
+Compose-Konfiguration: gültig (config --quiet)
+
+NAME                                IMAGE                           COMMAND                  SERVICE         CREATED      STATUS                 PORTS
+rheinblick-portal-database-1        mariadb:11.4.12                 "docker-entrypoint.s…"   database        7 days ago   Up 2 hours (healthy)   3306/tcp
+rheinblick-portal-portal-1          wordpress:6.9.4-php8.3-apache   "docker-entrypoint.s…"   portal          7 days ago   Up 2 hours (healthy)   80/tcp
+rheinblick-portal-reverse-proxy-1   rheinblick/nginx-proxy:1.0      "/docker-entrypoint.…"   reverse-proxy   7 days ago   Up 2 hours (healthy)   127.0.0.1:80->80/tcp, 127.0.0.1:443->443/tcp
+
+=== Docker-Netzzuordnung ===
+04.12.2026 12:03 CET
+/rheinblick-portal-reverse-proxy-1: rheinblick-portal_frontend_net
+/rheinblick-portal-portal-1: rheinblick-portal_backend_net rheinblick-portal_frontend_net
+/rheinblick-portal-database-1: rheinblick-portal_backend_net
+
+=== Health-Bericht vom 04.12.2026 ===
+Befehl: bash skripte/05_health_report.sh
+HTTPS Status Code: 200
+Exit-Code: 0

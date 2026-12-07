@@ -1,0 +1,18 @@
+=== Backup- und Restore-Nachweis ===
+
+Backup (T23), 26.11.2026, 16:44 Uhr
+Laut Backup-Log wurde die Sicherung backup_20261126_164418
+abgeschlossen und SHA256-Prüfsummen wurden erstellt.
+
+Nachprüfung am 04.12.2026:
+(cd backups/backup_20261126_164418 && sha256sum -c SHA256SUMS.txt)
+rheinblick_portal.sql: OK
+portal_data.tar.gz: OK
+konfiguration.tar.gz: OK
+
+Restore (T24), 25.11.2026, 13:24 Uhr
+Laut Restore-Log: Prüfsummen verifiziert, MariaDB-Datenbank
+und WordPress-Volume portal_data wiederhergestellt.
+HTTPS-Funktionsnachtest: Status 200.
+Das Log benennt weder den verwendeten Sicherungsordner
+noch eine getrennte Testumgebung.

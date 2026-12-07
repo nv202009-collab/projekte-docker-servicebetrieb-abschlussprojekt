@@ -1,0 +1,3 @@
+Quelle: lokales Startprotokoll.
+2026-11-26 16:20:37: Nach erfolgreicher Compose-Prüfung und Stack-Start meldeten alle Dienste healthy.
+2026-11-26 16:20:37: HTTPS-Status 200.

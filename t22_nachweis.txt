@@ -1,0 +1,11 @@
+Auszug aus log_report_20261125_151825.log
+Nur Zeitpunkt und Zähler, keine Logmeldungen.
+Zeitstempel: 2026-11-25 15:18:25
+CRITICAL/FATAL  : 150
+ERROR           : 43
+WARNING         : 2
+INFO            : 14
+OTHER           : 538
+reverse-proxy   : 300
+portal          : 300
+database        : 147

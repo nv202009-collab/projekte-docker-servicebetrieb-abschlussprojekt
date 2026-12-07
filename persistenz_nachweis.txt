@@ -1,0 +1,12 @@
+=== Persistenz-Nachtest zu T12 am 04.12.2026 ===
+Testbeitrag: IHK-Persistenztest 04.12.2026 (ID 20)
+Vorher: über HTTPS abrufbar, Status publish.
+Veröffentlicht am 04.12.2026 um 12:37:12 Uhr (WordPress-Zeit).
+
+Nur der WordPress-Container (Service portal) wurde neu gestartet.
+Docker-Startzeit vorher: 2026-12-04T09:16:02.180101749Z
+Docker-Startzeit nachher: 2026-12-04T11:39:23.628679561Z
+
+Nachher: derselbe Beitrag erneut über HTTPS abrufbar.
+ID, Titel, Status publish und Veröffentlichungszeit unverändert.
+Ergebnis: bestanden. Keine Neuerstellung des Containers getestet.

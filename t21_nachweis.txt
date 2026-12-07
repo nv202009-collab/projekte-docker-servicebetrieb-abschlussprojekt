@@ -1,0 +1,6 @@
+Nachtest vom 07.12.2026: CPU- und RAM-Grenzen
+Quelle: docker inspect, HostConfig.NanoCpus und HostConfig.Memory.
+Nginx: 0,5 CPU und 256 MiB RAM.
+WordPress: 1 CPU und 1 GiB RAM.
+MariaDB: 1 CPU und 1 GiB RAM.
+Damit sind die Limits der vorhandenen Container bestätigt. Kein Lasttest.

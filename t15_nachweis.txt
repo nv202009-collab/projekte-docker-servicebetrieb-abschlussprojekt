@@ -1,0 +1,5 @@
+T15 – Nachtest am 07.12.2026 09:44 CET
+Kopie des Startskripts in einem separaten Wegwerfordner geprüft.
+Die erforderliche Datei db_user_password.txt wurde absichtlich weggelassen.
+Ergebnis: Vorprüfung meldete die fehlende Datei und brach mit Exit-Code 1 ab.
+Docker und curl wurden nicht aufgerufen. Kein Test des anschließenden Stack-Starts.
