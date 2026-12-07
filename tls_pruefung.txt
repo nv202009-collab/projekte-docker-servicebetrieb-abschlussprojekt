@@ -1,9 +1,0 @@
-=== Nachtest am 04.12.2026: HTTPS und HTTP-Weiterleitung ===
-HTTPS mit Zertifikatsprüfung (11:39 Uhr):
-Befehl: curl --cacert zertifikate/ca/rheinblick-ca.crt -I https://portal.rheinblick.test
-Ergebnis: HTTP/2 200. Die Zertifikatsprüfung mit der Rheinblick-CA war aktiv und erfolgreich.
-
-HTTP-Weiterleitung (11:41 Uhr):
-Befehl: curl -I http://portal.rheinblick.test
-Ergebnis: HTTP/1.1 301 Moved Permanently
-Location: https://portal.rheinblick.test/

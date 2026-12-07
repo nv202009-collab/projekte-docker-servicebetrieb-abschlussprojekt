@@ -19,9 +19,7 @@ if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
 fi
 
 mkdir -p "$PROJECT_DIR/logs"
-EXIT_CODE=0
-
-{
+(
   echo "=== RHEINBLICK PORTAL HEALTH REPORT ==="
   echo "Zeitstempel: $(date '+%Y-%m-%d %H:%M:%S')"
   echo ""
@@ -40,8 +38,6 @@ EXIT_CODE=0
   echo "HTTPS Status Code: $HTTP_CODE"
   if [[ ! "$HTTP_CODE" =~ ^(200|301|302)$ ]]; then
     echo "WARNUNG: HTTPS nicht erreichbar!"
-    EXIT_CODE=1
+    exit 1
   fi
-} | tee "$REPORT_FILE"
-
-exit $EXIT_CODE
+) | tee "$REPORT_FILE"

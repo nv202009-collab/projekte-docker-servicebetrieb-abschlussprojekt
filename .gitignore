@@ -16,3 +16,16 @@ backups/*
 *.tar.gz
 *.tmp
 *.TMP
+
+# Lokale Konfiguration, Schlüssel und unveröffentlichte Abgaben
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.log
+*.zip
+*.sql.gz
+*.docx:Zone.Identifier
+*.png:Zone.Identifier
+__pycache__/
