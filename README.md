@@ -70,3 +70,7 @@ Die [Portal-Anleitung](portal/einbau_und_demo.txt) beschreibt, wie die mitgelief
 Oberfläche ins bestehende WordPress kommt. Zugangsdaten, private Schlüssel,
 Datenbank-Dumps und Rohprotokolle gehören nicht ins Repository. Der Restore
 kann laufende Daten überschreiben und sollte zuerst getrennt getestet werden.
+
+## Projektdokumentation
+
+[Projektübersicht und Betriebsdokumentation öffnen](dokumentation/)
